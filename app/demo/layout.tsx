@@ -3,7 +3,7 @@ import type { Metadata } from "next"
 export const metadata: Metadata = {
   title: "Live Shipment Tracking Demo — Client Portal",
   description:
-    "See the Skies client portal live: real-time shipment tracking for air & sea freight and customs clearance in Beirut, Lebanon. Book a personal demo.",
+    "See the Skies client portal live: real-time shipment tracking for air, sea & land freight and customs clearance in Beirut, Lebanon. Book a personal demo.",
   alternates: { canonical: "/demo" },
   openGraph: {
     title: "Live Shipment Tracking Demo | Skies Shipping & Clearing",

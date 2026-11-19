@@ -10,6 +10,7 @@ import {
   ShieldCheck,
   Thermometer,
   Truck,
+  Warehouse,
   Radar,
   FolderOpen,
   MailCheck,
@@ -24,7 +25,7 @@ const copy = {
     heroTitle1: "We Move It,",
     heroTitle2: "You Track It.",
     heroSub:
-      "Air & Sea Freight · Customs Clearance · Live Tracking. Every shipment gets a live status in your client portal — with an email in your inbox at every stage.",
+      "Air, Sea & Land Freight · Customs Clearance · Live Tracking. Every shipment gets a live status in your client portal — with an email in your inbox at every stage.",
     ctaQuote: "Get a Quote",
     ctaDemo: "Schedule a Live Demo",
     digitalTitle: "The only clearing company in Lebanon with a real client portal",
@@ -68,6 +69,12 @@ const copy = {
         id: "sea-freight",
       },
       {
+        icon: Truck,
+        title: "Land Freight — FTL & LTL",
+        desc: "Cross-border overland trucking to and from Lebanon, Syria, Jordan and the GCC.",
+        id: "land-freight",
+      },
+      {
         icon: FileCheck,
         title: "Customs Clearance",
         desc: "In-house licensed brokers at the port and airport. Our core craft.",
@@ -86,7 +93,7 @@ const copy = {
         id: "cold-chain",
       },
       {
-        icon: Truck,
+        icon: Warehouse,
         title: "Door-to-Door Delivery",
         desc: "From origin pickup to your warehouse floor, one accountable partner.",
         id: "door-to-door",
@@ -110,7 +117,7 @@ const copy = {
     heroTitle1: "نحن ننقلها،",
     heroTitle2: "أنت تتابعها.",
     heroSub:
-      "شحن جوي وبحري · تخليص جمركي · تتبّع مباشر. كل شحنة لها حالة مباشرة في بوابة العملاء — مع بريد إلكتروني إلى صندوقك في كل مرحلة.",
+      "شحن جوي وبحري وبرّي · تخليص جمركي · تتبّع مباشر. كل شحنة لها حالة مباشرة في بوابة العملاء — مع بريد إلكتروني إلى صندوقك في كل مرحلة.",
     ctaQuote: "اطلب عرض سعر",
     ctaDemo: "احجز عرضاً مباشراً",
     digitalTitle: "شركة التخليص الوحيدة في لبنان مع بوابة عملاء حقيقية",
@@ -154,6 +161,12 @@ const copy = {
         id: "sea-freight",
       },
       {
+        icon: Truck,
+        title: "الشحن البري — حمولات كاملة ومجمّعة",
+        desc: "نقل برّي عبر الحدود من وإلى لبنان وسوريا والأردن ودول الخليج.",
+        id: "land-freight",
+      },
+      {
         icon: FileCheck,
         title: "التخليص الجمركي",
         desc: "مخلّصون مرخّصون من فريقنا في المرفأ والمطار. اختصاصنا الأساسي.",
@@ -172,7 +185,7 @@ const copy = {
         id: "cold-chain",
       },
       {
-        icon: Truck,
+        icon: Warehouse,
         title: "التوصيل من الباب إلى الباب",
         desc: "من الاستلام في المنشأ إلى مستودعك، شريك واحد مسؤول.",
         id: "door-to-door",

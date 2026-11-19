@@ -11,6 +11,7 @@ import {
   ShieldCheck,
   Thermometer,
   Truck,
+  Warehouse,
   Radar,
   Check,
   ArrowRight,
@@ -49,6 +50,19 @@ const copy = {
           "LCL consolidation for smaller shipments",
           "D/O collection and shipping-line coordination handled for you",
           "B/L and duties receipts visible in your portal",
+        ],
+      },
+      {
+        id: "land-freight",
+        icon: Truck,
+        title: "Land Freight — FTL & LTL",
+        lead: "Overland trucking across the region, when air is too costly and sea too slow.",
+        body: "Road freight connects Lebanon to the region by truck. We arrange full-truckload and groupage transport — including cross-border movements to and from Syria, Jordan, Iraq, Turkey and the GCC — with customs transit, border formalities, and the same live tracking wrapped around every leg.",
+        points: [
+          "Full-truckload (FTL) and groupage (LTL / part-load) options",
+          "Cross-border road freight to and from Lebanon and the region",
+          "Customs transit and border-crossing formalities handled end-to-end",
+          "CMR and transit documents uploaded to your portal account",
         ],
       },
       {
@@ -92,7 +106,7 @@ const copy = {
       },
       {
         id: "door-to-door",
-        icon: Truck,
+        icon: Warehouse,
         title: "Door-to-Door Delivery",
         lead: "From your supplier's dock to your warehouse floor — one accountable partner.",
         body: "We close the loop: origin pickup, freight, clearance, and final delivery anywhere in Lebanon on our coordinated trucks. One contract, one point of contact, one portal showing the whole journey.",
@@ -141,6 +155,19 @@ const copy = {
         ],
       },
       {
+        id: "land-freight",
+        icon: Truck,
+        title: "الشحن البري — حمولات كاملة ومجمّعة",
+        lead: "نقل برّي عبر المنطقة، حين يكون الجوي مكلفاً والبحري بطيئاً.",
+        body: "يربط الشحن البرّي لبنان بالمنطقة عبر الشاحنات. نؤمّن النقل بالحمولة الكاملة أو المجمّعة — بما في ذلك العبور البرّي من وإلى سوريا والأردن والعراق وتركيا ودول الخليج — مع معاملات العبور الجمركي وإجراءات الحدود، والتتبّع المباشر نفسه حول كل مرحلة.",
+        points: [
+          "حمولة كاملة (FTL) أو مجمّعة (LTL / حمولة جزئية)",
+          "شحن برّي عبر الحدود من وإلى لبنان وفي أنحاء المنطقة",
+          "معاملات العبور الجمركي وإجراءات الحدود من البداية للنهاية",
+          "مستندات CMR والعبور في حسابك على البوابة",
+        ],
+      },
+      {
         id: "customs-clearance",
         icon: FileCheck,
         title: "التخليص الجمركي",
@@ -181,7 +208,7 @@ const copy = {
       },
       {
         id: "door-to-door",
-        icon: Truck,
+        icon: Warehouse,
         title: "التوصيل من الباب إلى الباب",
         lead: "من رصيف المورّد إلى مستودعك — شريك واحد مسؤول.",
         body: "نغلق الدائرة: الاستلام في المنشأ، الشحن، التخليص، والتسليم النهائي في أي مكان في لبنان عبر شاحناتنا المنسّقة. عقد واحد، جهة اتصال واحدة، وبوابة واحدة تعرض الرحلة كاملة.",

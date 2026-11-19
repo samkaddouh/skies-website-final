@@ -3,12 +3,12 @@ import type { Metadata } from "next"
 export const metadata: Metadata = {
   title: "Shipping, Customs Clearance & Freight Services in Beirut",
   description:
-    "Air freight, sea freight (FCL & LCL), and licensed customs clearance at the Port of Beirut and Beirut Airport. Door-to-door shipping across Lebanon with live tracking.",
+    "Air freight, sea freight (FCL & LCL), land freight, and licensed customs clearance at the Port of Beirut and Beirut Airport. Cross-border and door-to-door shipping across Lebanon and the region with live tracking.",
   alternates: { canonical: "/services" },
   openGraph: {
     title: "Shipping, Customs Clearance & Freight Services in Beirut | Skies Shipping & Clearing",
     description:
-      "Air & sea freight, licensed customs clearance at the Port of Beirut and Beirut Airport, and live shipment tracking.",
+      "Air, sea & land freight, licensed customs clearance at the Port of Beirut and Beirut Airport, and live shipment tracking.",
     url: "https://www.skies-lb.com/services",
   },
 }

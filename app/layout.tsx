@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     template: "%s | Skies Shipping & Clearing",
   },
   description:
-    "Licensed customs clearing and freight company at the Port of Beirut and Beirut Airport. Air & sea freight, customs clearance, and a client portal with live shipment tracking. We Move It, You Track It.",
+    "Licensed customs clearing and freight company at the Port of Beirut and Beirut Airport. Air, sea & land freight, customs clearance, and a client portal with live shipment tracking. We Move It, You Track It.",
   keywords: [
     "customs clearance Beirut",
     "clearing company Beirut",
@@ -32,6 +32,9 @@ export const metadata: Metadata = {
     "Beirut Airport cargo clearance",
     "air freight Lebanon",
     "sea freight Beirut",
+    "land freight Lebanon",
+    "road freight Lebanon",
+    "cross-border trucking Lebanon",
     "import export Lebanon",
     "shipment tracking Lebanon",
     "تخليص جمركي بيروت",
@@ -53,7 +56,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Skies Shipping & Clearing — We Move It, You Track It.",
     description:
-      "Air & Sea Freight · Customs Clearance · Live Tracking. The first clearing company in Lebanon with a real-time client portal.",
+      "Air, Sea & Land Freight · Customs Clearance · Live Tracking. The first clearing company in Lebanon with a real-time client portal.",
     url: "https://www.skies-lb.com",
     siteName: "Skies Shipping & Clearing",
     locale: "en_US",
@@ -62,7 +65,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Skies Shipping & Clearing — We Move It, You Track It.",
-    description: "Air & Sea Freight · Customs Clearance · Live Tracking — Beirut, Lebanon.",
+    description: "Air, Sea & Land Freight · Customs Clearance · Live Tracking — Beirut, Lebanon.",
   },
 }
 
@@ -76,7 +79,7 @@ const structuredData = {
       alternateName: "Skies Lebanon",
       slogan: "We Move It, You Track It.",
       description:
-        "Licensed customs clearing and freight forwarding company in Beirut, Lebanon. Air & sea freight, customs clearance at the Port of Beirut and Beirut Airport, with live shipment tracking through a client portal.",
+        "Licensed customs clearing and freight forwarding company in Beirut, Lebanon. Air, sea & land freight, customs clearance at the Port of Beirut and Beirut Airport, with live shipment tracking through a client portal.",
       url: "https://www.skies-lb.com",
       logo: "https://www.skies-lb.com/Skies_Logo.png",
       image: "https://www.skies-lb.com/Skies_Logo.png",
@@ -123,6 +126,14 @@ const structuredData = {
               "@type": "Service",
               name: "Sea Freight",
               description: "FCL and LCL sea freight through the Port of Beirut.",
+            },
+          },
+          {
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
+              name: "Land Freight",
+              description: "Cross-border FTL and LTL road freight to and from Lebanon and the region.",
             },
           },
           {

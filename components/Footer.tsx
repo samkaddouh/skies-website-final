@@ -27,8 +27,8 @@ const Footer: React.FC = () => {
             <h3 className="text-white text-lg font-bold">Skies Shipping &amp; Clearing</h3>
             <p className="mt-2 text-sm text-slate-400 leading-relaxed max-w-sm">
               {ar
-                ? "شحن جوي وبحري · تخليص جمركي · تتبّع مباشر — بيروت، لبنان."
-                : "Air & Sea Freight · Customs Clearance · Live Tracking — Beirut, Lebanon."}
+                ? "شحن جوي وبحري وبرّي · تخليص جمركي · تتبّع مباشر — بيروت، لبنان."
+                : "Air, Sea & Land Freight · Customs Clearance · Live Tracking — Beirut, Lebanon."}
             </p>
             <ul className="mt-5 space-y-2.5 text-sm">
               <li className="flex items-center gap-2.5">
