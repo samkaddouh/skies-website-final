@@ -3,6 +3,7 @@
 import Link from "next/link"
 import { useLanguage } from "@/contexts/LanguageContext"
 import TrackingDemo from "@/components/TrackingDemo"
+import Faq from "@/components/Faq"
 import {
   Plane,
   Ship,
@@ -338,6 +339,9 @@ export default function ClientHomeContent() {
           </div>
         </div>
       </section>
+
+      {/* ============ FAQ ============ */}
+      <Faq />
 
       {/* ============ CTA ============ */}
       <section className="py-16 md:py-24">

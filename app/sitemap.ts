@@ -1,9 +1,12 @@
 import type { MetadataRoute } from "next"
 
-const BASE_URL = "https://www.skies-lb.com"
+const BASE_URL = "https://www.skieslb.com"
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date()
+  // Stable date of the last meaningful content update. Bump this when page content
+  // changes — using new Date() made every URL look edited on every deploy, which
+  // trains crawlers to ignore the signal.
+  const lastModified = new Date("2026-12-04")
 
   return [
     { url: `${BASE_URL}/`, lastModified, changeFrequency: "weekly", priority: 1 },
