@@ -8,7 +8,7 @@ import { Input } from "@/components/ui/input"
 import { DimensionsInput } from "./DimensionsInput"
 import { WeightInput } from "./WeightInput"
 import { useState } from "react"
-import { BaseQuoteSchema, SeaFreightSchema } from "@/app/quote/schema"
+import { BaseQuoteSchema, SeaFreightSchema } from "@/lib/quote-schema"
 
 interface CargoDetailsProps {
   data: {

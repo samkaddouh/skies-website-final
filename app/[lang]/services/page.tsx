@@ -1,7 +1,7 @@
 "use client"
 
 import { Suspense, useEffect } from "react"
-import Link from "next/link"
+import LocaleLink from "@/components/LocaleLink"
 import { useSearchParams } from "next/navigation"
 import { useLanguage } from "@/contexts/LanguageContext"
 import {
@@ -250,13 +250,13 @@ function ServicesContent() {
           <div className="max-w-2xl">
             <h1 className="text-4xl md:text-5xl font-bold tracking-tight text-white">{t.heroTitle}</h1>
             <p className="mt-5 text-lg text-slate-300 leading-relaxed">{t.heroSub}</p>
-            <Link
+            <LocaleLink
               href="/quote"
               className="mt-8 inline-flex items-center gap-2 rounded-xl bg-sky-500 px-6 py-3.5 text-base font-semibold text-white hover:bg-sky-400 transition-colors"
             >
               {t.ctaQuote}
               <Arrow size={18} />
-            </Link>
+            </LocaleLink>
           </div>
         </div>
       </section>
@@ -296,13 +296,13 @@ function ServicesContent() {
         <div className="max-w-4xl mx-auto mt-14 rounded-3xl bg-slate-950 px-8 py-12 text-center">
           <h2 className="text-2xl md:text-3xl font-bold text-white">{t.ctaTitle}</h2>
           <p className="mt-3 text-slate-300">{t.ctaSub}</p>
-          <Link
+          <LocaleLink
             href="/quote"
             className="mt-7 inline-flex items-center gap-2 rounded-xl bg-sky-500 px-6 py-3.5 text-base font-semibold text-white hover:bg-sky-400 transition-colors"
           >
             {t.ctaQuote}
             <Arrow size={18} />
-          </Link>
+          </LocaleLink>
         </div>
       </div>
     </div>

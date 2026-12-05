@@ -1,51 +1,22 @@
 "use client"
 
-import { createContext, useContext, useEffect, useState } from "react"
+import { createContext, useContext } from "react"
 import type { ReactNode } from "react"
-
-type Language = "en" | "ar"
+import type { Locale } from "@/lib/i18n"
 
 interface LanguageContextType {
-  language: Language
-  setLanguage: (lang: Language) => void
+  language: Locale
   dir: "ltr" | "rtl"
 }
 
 const LanguageContext = createContext<LanguageContextType | undefined>(undefined)
 
-export function LanguageProvider({ children }: { children: ReactNode }) {
-  const [language, setLanguage] = useState<Language>("en")
-  const [dir, setDir] = useState<"ltr" | "rtl">("ltr")
-
-  useEffect(() => {
-    const savedLang = localStorage.getItem("language") as Language
-    if (savedLang) {
-      setLanguage(savedLang)
-      setDir(savedLang === "ar" ? "rtl" : "ltr")
-      document.documentElement.dir = savedLang === "ar" ? "rtl" : "ltr"
-      document.documentElement.lang = savedLang
-    }
-  }, [])
-
-  const handleLanguageChange = (newLang: Language) => {
-    setLanguage(newLang)
-    setDir(newLang === "ar" ? "rtl" : "ltr")
-    document.documentElement.dir = newLang === "ar" ? "rtl" : "ltr"
-    document.documentElement.lang = newLang
-    localStorage.setItem("language", newLang)
-  }
-
-  return (
-    <LanguageContext.Provider
-      value={{
-        language,
-        setLanguage: handleLanguageChange,
-        dir,
-      }}
-    >
-      {children}
-    </LanguageContext.Provider>
-  )
+// Language now comes from the URL (the /[lang] route segment) and is passed in
+// from the server layout, so the very first server-rendered HTML is already in the
+// right language and direction — no localStorage, no client-side flip.
+export function LanguageProvider({ language, children }: { language: Locale; children: ReactNode }) {
+  const dir: "ltr" | "rtl" = language === "ar" ? "rtl" : "ltr"
+  return <LanguageContext.Provider value={{ language, dir }}>{children}</LanguageContext.Provider>
 }
 
 export function useLanguage() {
@@ -55,4 +26,3 @@ export function useLanguage() {
   }
   return context
 }
-

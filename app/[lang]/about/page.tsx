@@ -1,7 +1,7 @@
 "use client"
 
 import type React from "react"
-import Link from "next/link"
+import LocaleLink from "@/components/LocaleLink"
 import { useLanguage } from "@/contexts/LanguageContext"
 import TrackingDemo from "@/components/TrackingDemo"
 import { Eye, Cpu, HandshakeIcon, Receipt, ArrowRight, ArrowLeft } from "lucide-react"
@@ -150,13 +150,13 @@ const AboutPage: React.FC = () => {
             <div>
               <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-white">{t.portalTitle}</h2>
               <p className="mt-5 text-lg text-slate-300 leading-relaxed">{t.portalSub}</p>
-              <Link
+              <LocaleLink
                 href="/demo"
                 className="mt-8 inline-flex items-center gap-2 rounded-xl bg-sky-500 px-6 py-3.5 text-base font-semibold text-white hover:bg-sky-400 transition-colors"
               >
                 {t.portalCta}
                 <Arrow size={18} />
-              </Link>
+              </LocaleLink>
             </div>
             <div className="pb-8">
               <TrackingDemo />
@@ -170,19 +170,19 @@ const AboutPage: React.FC = () => {
         <div className="container mx-auto px-6 sm:px-8 text-center">
           <h2 className="text-3xl font-bold tracking-tight text-slate-950">{t.ctaTitle}</h2>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
-            <Link
+            <LocaleLink
               href="/quote"
               className="inline-flex items-center gap-2 rounded-xl bg-sky-500 px-6 py-3.5 text-base font-semibold text-white hover:bg-sky-400 transition-colors"
             >
               {t.ctaQuote}
               <Arrow size={18} />
-            </Link>
-            <Link
+            </LocaleLink>
+            <LocaleLink
               href="/contact"
               className="inline-flex items-center rounded-xl ring-1 ring-slate-300 px-6 py-3.5 text-base font-semibold text-slate-700 hover:bg-slate-50 transition-colors"
             >
               {t.ctaContact}
-            </Link>
+            </LocaleLink>
           </div>
         </div>
       </section>
