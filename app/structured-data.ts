@@ -39,7 +39,11 @@ const services = [
   },
 ]
 
-export const structuredData = {
+// Returns the schema.org graph for the given page language. The business and
+// website entities are language-neutral; the FAQ is emitted in the page's language
+// so the structured data always matches the visible, server-rendered content.
+export function getStructuredData(lang: "en" | "ar") {
+  return {
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -114,9 +118,9 @@ export const structuredData = {
     },
     {
       "@type": "FAQPage",
-      "@id": `${BASE_URL}/#faq`,
-      inLanguage: "en",
-      mainEntity: faq.en.map((item) => ({
+      "@id": `${BASE_URL}${lang === "ar" ? "/ar" : ""}/#faq`,
+      inLanguage: lang,
+      mainEntity: faq[lang].map((item) => ({
         "@type": "Question",
         name: item.q,
         acceptedAnswer: {
@@ -126,4 +130,5 @@ export const structuredData = {
       })),
     },
   ],
+  }
 }

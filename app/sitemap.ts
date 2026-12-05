@@ -1,19 +1,34 @@
 import type { MetadataRoute } from "next"
+import { BASE_URL } from "@/lib/i18n"
 
-const BASE_URL = "https://www.skieslb.com"
+type ChangeFreq = NonNullable<MetadataRoute.Sitemap[number]["changeFrequency"]>
+
+const routes: { path: string; changeFrequency: ChangeFreq; priority: number }[] = [
+  { path: "", changeFrequency: "weekly", priority: 1 },
+  { path: "/services", changeFrequency: "monthly", priority: 0.9 },
+  { path: "/quote", changeFrequency: "monthly", priority: 0.9 },
+  { path: "/about", changeFrequency: "monthly", priority: 0.7 },
+  { path: "/demo", changeFrequency: "monthly", priority: 0.7 },
+  { path: "/contact", changeFrequency: "monthly", priority: 0.6 },
+]
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  // Stable date of the last meaningful content update. Bump this when page content
-  // changes — using new Date() made every URL look edited on every deploy, which
-  // trains crawlers to ignore the signal.
+  // Stable date of the last meaningful content update. Bump when page content
+  // changes rather than using new Date(), which made every URL look edited on
+  // every deploy and trained crawlers to ignore the signal.
   const lastModified = new Date("2026-12-04")
 
-  return [
-    { url: `${BASE_URL}/`, lastModified, changeFrequency: "weekly", priority: 1 },
-    { url: `${BASE_URL}/services`, lastModified, changeFrequency: "monthly", priority: 0.9 },
-    { url: `${BASE_URL}/quote`, lastModified, changeFrequency: "monthly", priority: 0.9 },
-    { url: `${BASE_URL}/about`, lastModified, changeFrequency: "monthly", priority: 0.7 },
-    { url: `${BASE_URL}/demo`, lastModified, changeFrequency: "monthly", priority: 0.7 },
-    { url: `${BASE_URL}/contact`, lastModified, changeFrequency: "monthly", priority: 0.6 },
-  ]
+  return routes.map((r) => {
+    const en = `${BASE_URL}${r.path || "/"}`
+    const ar = `${BASE_URL}/ar${r.path}`
+    return {
+      url: en,
+      lastModified,
+      changeFrequency: r.changeFrequency,
+      priority: r.priority,
+      alternates: {
+        languages: { en, ar },
+      },
+    }
+  })
 }

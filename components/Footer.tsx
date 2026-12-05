@@ -1,7 +1,7 @@
 "use client"
 
 import type React from "react"
-import Link from "next/link"
+import LocaleLink from "@/components/LocaleLink"
 import { useLanguage } from "@/contexts/LanguageContext"
 import { translations, type TranslationKey } from "@/utils/translations"
 import { Clock, MapPin, Phone, Mail, ExternalLink } from "lucide-react"
@@ -58,9 +58,9 @@ const Footer: React.FC = () => {
             <ul className="mt-4 space-y-2.5 text-sm">
               {links.map((link) => (
                 <li key={link.id}>
-                  <Link href={`/${link.id}`} className="hover:text-white transition-colors">
+                  <LocaleLink href={`/${link.id}`} className="hover:text-white transition-colors">
                     {t(link.label as TranslationKey)}
-                  </Link>
+                  </LocaleLink>
                 </li>
               ))}
               <li>

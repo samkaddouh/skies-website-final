@@ -13,6 +13,10 @@ module.exports = {
   			sans: [
   				'var(--font-inter)',
   				'sans-serif'
+  			],
+  			cairo: [
+  				'var(--font-cairo)',
+  				'sans-serif'
   			]
   		},
   		colors: {

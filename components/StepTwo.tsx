@@ -17,7 +17,7 @@ import { ServiceTypeSelector } from "@/components/forms/ServiceTypeSelector"
 
 import { AddressDetails } from "@/components/address-details"
 
-import { BaseQuoteSchema } from "@/app/quote/schema"
+import { BaseQuoteSchema } from "@/lib/quote-schema"
 
 
 export function StepTwo({

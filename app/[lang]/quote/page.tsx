@@ -14,7 +14,7 @@ import { StepTwo } from "@/components/StepTwo"
 import { ServiceType, CargoType, FormState, type ShippingTerm, nameSort } from "@/app/types/formState"
 import { initialFormState } from "@/app/states/initialFormState"
 import { StepThree } from "@/components/StepThree"
-import { BaseQuoteSchema, SeaFreightSchema, BaseQuoteOptionalSchema } from "@/app/quote/schema"
+import { BaseQuoteSchema, SeaFreightSchema, BaseQuoteOptionalSchema } from "@/lib/quote-schema"
 
 // Confirmation Modal component
 function ConfirmationModal({ isOpen, onConfirm, onCancel, t }: { isOpen: boolean, onConfirm: () => void, onCancel: () => void, t: (key: TranslationKey) => string }) {

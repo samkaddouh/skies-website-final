@@ -3,7 +3,7 @@ import { ServiceSpecificAreaProp } from "@/app/types/formState";
 import { CargoDetails } from "@/components/cargo-details";
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import { Label } from "@/components/ui/label";
-import { BaseQuoteSchema } from "@/app/quote/schema";
+import { BaseQuoteSchema } from "@/lib/quote-schema";
 
 export function AirServiceSpecificArea({
     handleDimensionsChange,

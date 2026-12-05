@@ -1,6 +1,6 @@
 "use client"
 
-import Link from "next/link"
+import LocaleLink from "@/components/LocaleLink"
 import { useLanguage } from "@/contexts/LanguageContext"
 import TrackingDemo from "@/components/TrackingDemo"
 import Faq from "@/components/Faq"
@@ -241,19 +241,19 @@ export default function ClientHomeContent() {
               </h1>
               <p className="mt-6 text-base sm:text-lg text-slate-300 leading-relaxed">{t.heroSub}</p>
               <div className="mt-8 flex flex-wrap gap-3">
-                <Link
+                <LocaleLink
                   href="/quote"
                   className="inline-flex items-center gap-2 rounded-xl bg-sky-500 px-6 py-3.5 text-base font-semibold text-white hover:bg-sky-400 transition-colors shadow-lg shadow-sky-500/25"
                 >
                   {t.ctaQuote}
                   <Arrow size={18} />
-                </Link>
-                <Link
+                </LocaleLink>
+                <LocaleLink
                   href="/demo"
                   className="inline-flex items-center gap-2 rounded-xl bg-white/5 ring-1 ring-white/20 px-6 py-3.5 text-base font-semibold text-white hover:bg-white/10 transition-colors"
                 >
                   {t.ctaDemo}
-                </Link>
+                </LocaleLink>
               </div>
             </div>
 
@@ -293,17 +293,17 @@ export default function ClientHomeContent() {
               <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-white">{t.servicesTitle}</h2>
               <p className="mt-3 text-lg text-slate-400">{t.servicesSub}</p>
             </div>
-            <Link
+            <LocaleLink
               href="/services"
               className="inline-flex items-center gap-2 text-sky-400 font-semibold hover:text-sky-300 transition-colors shrink-0"
             >
               {language === "ar" ? "كل الخدمات" : "All services"}
               <Arrow size={17} />
-            </Link>
+            </LocaleLink>
           </div>
           <div className="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {t.services.map((s) => (
-              <Link
+              <LocaleLink
                 key={s.id}
                 href={`/services?section=${s.id}`}
                 className="group rounded-2xl bg-white/5 ring-1 ring-white/10 p-6 hover:bg-white/[0.08] hover:ring-sky-400/40 transition-all"
@@ -319,7 +319,7 @@ export default function ClientHomeContent() {
                   <Radar size={13} />
                   {t.trackNote}
                 </p>
-              </Link>
+              </LocaleLink>
             ))}
           </div>
         </div>
@@ -351,13 +351,13 @@ export default function ClientHomeContent() {
             <h2 className="relative text-3xl md:text-4xl font-bold tracking-tight text-white">{t.ctaTitle}</h2>
             <p className="relative mt-4 text-lg text-slate-300">{t.ctaSub}</p>
             <div className="relative mt-8 flex flex-wrap justify-center gap-3">
-              <Link
+              <LocaleLink
                 href="/quote"
                 className="inline-flex items-center gap-2 rounded-xl bg-sky-500 px-6 py-3.5 text-base font-semibold text-white hover:bg-sky-400 transition-colors"
               >
                 {t.ctaPrimary}
                 <Arrow size={18} />
-              </Link>
+              </LocaleLink>
               <a
                 href="https://skieslogistics.com/login"
                 target="_blank"
