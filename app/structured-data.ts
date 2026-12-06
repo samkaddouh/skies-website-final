@@ -8,10 +8,11 @@ const BUSINESS_ID = `${BASE_URL}/#business`
 // strongest signals for both Google's Knowledge Graph and AI answer engines. Fill in
 // the real URLs as they become available.
 const sameAs: string[] = [
+  "https://maps.app.goo.gl/Fjo8mAXkjx8U3f536",
+  // Add social profiles as they go live (strengthens entity recognition):
   // "https://www.facebook.com/...",
   // "https://www.instagram.com/...",
   // "https://www.linkedin.com/company/...",
-  // Google Business Profile short link (maps.app.goo.gl/...) once available.
 ]
 
 const services = [
