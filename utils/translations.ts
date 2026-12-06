@@ -156,6 +156,7 @@ export const translations = {
         //Navbar
 
         home: "Home",
+        resources: "Guides",
         about: "About",
         services: "Services",
         contact: "Contact",
@@ -463,6 +464,7 @@ export const translations = {
         originAddressPlaceholder: "مثال: 123 شارع الرئيسي، دبي، الإمارات",
         //Navbar
         home: "الرئيسية",
+        resources: "أدلة",
         about: "من نحن",
         services: "الخدمات",
         contact: "اتصل بنا",

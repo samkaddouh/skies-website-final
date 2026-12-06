@@ -15,6 +15,7 @@ const Footer: React.FC = () => {
   const links = [
     { id: "services", label: "services" },
     { id: "about", label: "about" },
+    { id: "resources", label: "resources" },
     { id: "quote", label: "getQuote" },
     { id: "contact", label: "contact" },
   ]
