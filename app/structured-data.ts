@@ -1,4 +1,5 @@
 import { faq } from "@/lib/faq"
+import { GMAPS_URL } from "@/lib/i18n"
 
 const BASE_URL = "https://www.skieslb.com"
 const BUSINESS_ID = `${BASE_URL}/#business`
@@ -8,7 +9,7 @@ const BUSINESS_ID = `${BASE_URL}/#business`
 // strongest signals for both Google's Knowledge Graph and AI answer engines. Fill in
 // the real URLs as they become available.
 const sameAs: string[] = [
-  "https://maps.app.goo.gl/Fjo8mAXkjx8U3f536",
+  GMAPS_URL,
   // Add social profiles as they go live (strengthens entity recognition):
   // "https://www.facebook.com/...",
   // "https://www.instagram.com/...",
@@ -64,10 +65,12 @@ export function getStructuredData(lang: "en" | "ar") {
       currenciesAccepted: "USD",
       address: {
         "@type": "PostalAddress",
+        streetAddress: "Beydoun Bldg, 1st Floor, Airport Road",
         addressLocality: "Beirut",
         addressRegion: "Beirut",
         addressCountry: "LB",
       },
+      hasMap: GMAPS_URL,
       geo: {
         "@type": "GeoCoordinates",
         latitude: 33.8938,

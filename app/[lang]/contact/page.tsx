@@ -3,6 +3,7 @@
 import type React from "react"
 import { useState } from "react"
 import { useLanguage } from "@/contexts/LanguageContext"
+import { GMAPS_URL } from "@/lib/i18n"
 import { sendEmail } from "@/actions/index"
 import { CheckCircle, AlertCircle, Phone, Mail, MapPin, Clock } from "lucide-react"
 
@@ -14,7 +15,7 @@ const copy = {
     phone: "Phone",
     email: "Email",
     location: "Location",
-    locationValue: "Beirut, Lebanon",
+    locationValue: "Beydoun Bldg, 1st Floor, Airport Road, Beirut, Lebanon",
     hours: "Hours",
     hoursValue: "Mon–Fri, 8:00 AM – 5:00 PM",
     hoursClosed: "Sat–Sun closed",
@@ -37,7 +38,7 @@ const copy = {
     phone: "الهاتف",
     email: "البريد الإلكتروني",
     location: "الموقع",
-    locationValue: "بيروت، لبنان",
+    locationValue: "مبنى بيدون، الطابق الأول، طريق المطار، بيروت، لبنان",
     hours: "ساعات العمل",
     hoursValue: "الاثنين–الجمعة، 8:00 صباحاً – 5:00 مساءً",
     hoursClosed: "السبت–الأحد مغلق",
@@ -96,7 +97,7 @@ export default function ContactPage() {
   const infoCards = [
     { icon: Phone, label: t.phone, value: "+961 1 456 000", href: "tel:+9611456000", ltr: true },
     { icon: Mail, label: t.email, value: "sales@skieslb.com", href: "mailto:sales@skieslb.com", ltr: true },
-    { icon: MapPin, label: t.location, value: t.locationValue },
+    { icon: MapPin, label: t.location, value: t.locationValue, href: GMAPS_URL, external: true },
     { icon: Clock, label: t.hours, value: t.hoursValue, sub: t.hoursClosed },
   ]
 
@@ -130,6 +131,8 @@ export default function ContactPage() {
                         href={c.href}
                         className="text-base font-semibold text-slate-900 hover:text-sky-600 transition-colors tabular-nums"
                         dir={c.ltr ? "ltr" : undefined}
+                        target={c.external ? "_blank" : undefined}
+                        rel={c.external ? "noopener noreferrer" : undefined}
                       >
                         {c.value}
                       </a>

@@ -5,6 +5,7 @@ import LocaleLink from "@/components/LocaleLink"
 import { useLanguage } from "@/contexts/LanguageContext"
 import { translations, type TranslationKey } from "@/utils/translations"
 import { Clock, MapPin, Phone, Mail, ExternalLink } from "lucide-react"
+import { GMAPS_URL } from "@/lib/i18n"
 
 const Footer: React.FC = () => {
   const { language } = useLanguage()
@@ -33,7 +34,16 @@ const Footer: React.FC = () => {
             <ul className="mt-5 space-y-2.5 text-sm">
               <li className="flex items-center gap-2.5">
                 <MapPin size={16} className="text-sky-400 shrink-0" />
-                <span>{ar ? "بيروت، لبنان" : "Beirut, Lebanon"}</span>
+                <a
+                  href={GMAPS_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-white transition-colors"
+                >
+                  {ar
+                    ? "مبنى بيدون، الطابق الأول، طريق المطار، بيروت، لبنان"
+                    : "Beydoun Bldg, 1st Floor, Airport Road, Beirut, Lebanon"}
+                </a>
               </li>
               <li className="flex items-center gap-2.5">
                 <Phone size={16} className="text-sky-400 shrink-0" />

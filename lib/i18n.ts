@@ -9,6 +9,10 @@ export const defaultLocale: Locale = "en"
 
 export const BASE_URL = "https://www.skieslb.com"
 
+// Google Business Profile / Maps link — used for the clickable address and the
+// sameAs / hasMap structured data so the site and the listing are one entity.
+export const GMAPS_URL = "https://maps.app.goo.gl/Fjo8mAXkjx8U3f536"
+
 export function isLocale(value: string): value is Locale {
   return (locales as string[]).includes(value)
 }
