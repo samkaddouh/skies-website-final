@@ -54,6 +54,7 @@ export function getStructuredData(lang: "en" | "ar") {
       name: "Skies Shipping & Clearing",
       alternateName: ["Skies Lebanon", "Skies Shipping and Clearing", "شركة Skies للشحن والتخليص"],
       slogan: "We Move It, You Track It.",
+      foundingDate: "2003-05",
       description:
         "Licensed customs clearing and freight forwarding company in Beirut, Lebanon. Air, sea & land freight, customs clearance at the Port of Beirut and Beirut Airport, with live shipment tracking through a client portal.",
       url: BASE_URL,
