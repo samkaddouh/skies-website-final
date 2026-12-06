@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next"
 import { BASE_URL } from "@/lib/i18n"
+import { serviceSlugs } from "@/lib/services"
 
 type ChangeFreq = NonNullable<MetadataRoute.Sitemap[number]["changeFrequency"]>
 
@@ -7,6 +8,11 @@ const routes: { path: string; changeFrequency: ChangeFreq; priority: number }[] 
   { path: "", changeFrequency: "weekly", priority: 1 },
   { path: "/services", changeFrequency: "monthly", priority: 0.9 },
   { path: "/quote", changeFrequency: "monthly", priority: 0.9 },
+  ...serviceSlugs.map((slug) => ({
+    path: `/services/${slug}`,
+    changeFrequency: "monthly" as ChangeFreq,
+    priority: 0.8,
+  })),
   { path: "/about", changeFrequency: "monthly", priority: 0.7 },
   { path: "/demo", changeFrequency: "monthly", priority: 0.7 },
   { path: "/contact", changeFrequency: "monthly", priority: 0.6 },

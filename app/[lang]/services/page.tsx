@@ -288,6 +288,13 @@ function ServicesContent() {
                 <Radar size={15} className="text-sky-500 shrink-0" />
                 {t.trackLine}
               </p>
+              <LocaleLink
+                href={`/services/${s.id}`}
+                className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-sky-600 hover:text-sky-500 transition-colors"
+              >
+                {language === "ar" ? "اعرف المزيد عن هذه الخدمة" : "Learn more about this service"}
+                <Arrow size={15} />
+              </LocaleLink>
             </section>
           ))}
         </div>
