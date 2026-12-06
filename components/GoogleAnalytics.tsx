@@ -1,9 +1,11 @@
 import Script from "next/script"
 
-// Google Analytics 4. Set NEXT_PUBLIC_GA_ID (e.g. "G-XXXXXXXXXX") in your environment
-// to enable it. When the var is absent (e.g. local dev) nothing is injected.
+// Google Analytics 4. The measurement ID is public (it ships in the client HTML),
+// so it is set directly here. NEXT_PUBLIC_GA_ID can still override it per environment.
+const GA_ID = process.env.NEXT_PUBLIC_GA_ID || "G-C2JFFM48R6"
+
 export default function GoogleAnalytics() {
-  const gaId = process.env.NEXT_PUBLIC_GA_ID
+  const gaId = GA_ID
   if (!gaId) return null
 
   return (
