@@ -8,12 +8,12 @@ export default function manifest(): MetadataRoute.Manifest {
       "Licensed customs clearing and freight company in Beirut, Lebanon — air, sea & land freight with live shipment tracking.",
     start_url: "/",
     display: "standalone",
-    background_color: "#020617",
-    theme_color: "#0ea5e9",
+    background_color: "#ffffff",
+    theme_color: "#007abe",
     icons: [
       {
-        src: "/apple-icon",
-        sizes: "180x180",
+        src: "/icon.png",
+        sizes: "256x256",
         type: "image/png",
       },
       {
